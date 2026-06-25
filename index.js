@@ -34,9 +34,6 @@ async function getParty(id) {
 
 function PartyListItem(party) {
   const $party = document.createElement("li");
-  if (party.id === selectedParty?.id) {
-    $party.classList.add("selected");
-  }
   $party.innerHTML = `
     <button>${party.name}</button>
     `;
